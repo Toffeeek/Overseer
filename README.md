@@ -1,4 +1,4 @@
-# Overseer (fuck azam and fuck shohel)
+# Overseer 
 
 ## 1. Database instructions
 
@@ -27,3 +27,5 @@ Run this outside the psql terminal when you are make changes to the database
 mkdir -p server/db/migrations
 pg_dump -h 127.0.0.1 -U overseer_owner -d overseer --no-owner --no-privileges > server/db/<commit-name>.sql
 ```
+
+
